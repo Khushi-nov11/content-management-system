@@ -8,6 +8,7 @@ class FooterLinks extends Model
 {
   protected $fillable = [
     'footer_section_id',
+    'title',
     'subtitle',
     'url',
     'title_color',
